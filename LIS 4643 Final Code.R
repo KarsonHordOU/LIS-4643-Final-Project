@@ -469,9 +469,3 @@ barplot(
 print(originalConfusionMatrix$table)
 print(prunedConfusionMatrix$table)
 print(balancedConfusionMatrix$table)
-
-# Export model comparison results
-write.csv(modelComparison,
-          "Fraud_Model_Comparison.csv",
-          row.names = FALSE)
-
